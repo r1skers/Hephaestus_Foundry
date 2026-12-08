@@ -22,4 +22,4 @@ weight: 1
 5. **[一维环上的对流](/notes/systems/poisson-to-ns/advection/)**。用迎风格式把一个波形沿环搬运一圈，看它回来时保留了多少原来的形状。
 6. **[定常边界层](/notes/systems/poisson-to-ns/boundary-layer/)**。在对流和扩散相互平衡的薄层里，比较中心差分与迎风格式。
 7. **[Burgers 激波](/notes/systems/poisson-to-ns/burgers-shock/)**。用两种离散写法推进同一个间断，追踪激波的位置。
-8. **交错网格上的投影**（尚未发布）。回到课题 2，把压力放在格心、速度分量放在格面，再比较残差和散度。
+8. **[交错网格上的投影](/notes/systems/poisson-to-ns/staggered-grid/)**。回到课题 2，把压力放在格心、速度分量放在格面，再比较残差和散度。

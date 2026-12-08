@@ -22,4 +22,4 @@ The [self-directed Poisson rewrite](/en/notes/systems/poisson-equation/self-dire
 5. **[Advection around a ring](/en/notes/systems/poisson-to-ns/advection/).** Carry a profile once around a periodic domain with an upwind scheme and see how much of its shape survives.
 6. **[A steady boundary layer](/en/notes/systems/poisson-to-ns/boundary-layer/).** Compare centered and upwind differences in a thin layer where advection balances diffusion.
 7. **[A Burgers shock](/en/notes/systems/poisson-to-ns/burgers-shock/).** Track the position of the same discontinuity under two discretizations.
-8. **Projection on a staggered grid** (not yet published). Revisit the second study with pressure at cell centers and velocity components on cell faces. Compare the residual and divergence again.
+8. **[Projection on a staggered grid](/en/notes/systems/poisson-to-ns/staggered-grid/).** Revisit the second study with pressure at cell centers and velocity components on cell faces. Compare the residual and divergence again.

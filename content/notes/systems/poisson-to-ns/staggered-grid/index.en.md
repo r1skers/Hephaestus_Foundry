@@ -1,6 +1,6 @@
 ---
 date: '2026-12-02T00:00:00+09:00'
-draft: true
+draft: false
 title: 'Projection on a Staggered Grid: When Does the Pressure Residual Equal the Velocity Divergence?'
 summary: 'Put pressure at cell centers and velocities on faces, and the two measurements that separated in Study 02 agree at every sweep. Why does one Jacobi update reach tolerance while the other leaves a checkerboard?'
 description: 'Build the discrete divergence, gradient, and five-point Laplacian from three MAC-grid arrays. Use a closed-box projection to test wall reflections, two Jacobi updates, and conjugate gradients.'

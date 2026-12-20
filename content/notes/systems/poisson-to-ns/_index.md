@@ -23,3 +23,5 @@ weight: 1
 6. **[定常边界层](/notes/systems/poisson-to-ns/boundary-layer/)**。在对流和扩散相互平衡的薄层里，比较中心差分与迎风格式。
 7. **[Burgers 激波](/notes/systems/poisson-to-ns/burgers-shock/)**。用两种离散写法推进同一个间断，追踪激波的位置。
 8. **[交错网格上的投影](/notes/systems/poisson-to-ns/staggered-grid/)**。回到课题 2，把压力放在格心、速度分量放在格面，再比较残差和散度。
+9. **[方波绕环一圈](/notes/systems/poisson-to-ns/square-pulse/)**。把课题 5 的高斯脉冲换成方波，看峰顶从哪一步起越过 1，再试着在跳变附近限制通量修正。
+10. **[压力方程解到哪一步就够了](/notes/systems/poisson-to-ns/solve-budget/)**。沿用课题 8 的交错网格，逐步比较散度和速度误差，试着定一条停步线，再看前一段能不能用单精度算。

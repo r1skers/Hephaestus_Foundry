@@ -1,6 +1,6 @@
 ---
 date: '2026-12-20T00:00:00+09:00'
-draft: true
+draft: false
 title: 'When Can We Stop Solving the Pressure Equation?'
 summary: 'On a staggered grid with 128 cells per side, CG takes the divergence down by a factor of about 440,000 between steps 161 and 289, while the velocity error only falls from 1.17×10⁻⁴ to 1.08×10⁻⁴. In single precision the divergence stalls near 0.06. Follow the two curves and try to draw a stopping line for the pressure solve.'
 description: 'Separate the algebraic and discretization errors of a projection on a staggered grid, use one sequence of CG increments to test the effect of single-precision accumulation, and compare the cost of stopping early, switching precision, and restarting CG.'

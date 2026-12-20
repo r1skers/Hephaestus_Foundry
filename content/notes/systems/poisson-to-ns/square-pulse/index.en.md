@@ -1,6 +1,6 @@
 ---
 date: '2026-12-07T00:00:00+09:00'
-draft: true
+draft: false
 title: 'A Square Pulse on a Ring: Why Does the Peak Rise Above 1 as the Error Falls?'
 summary: 'Swap the Gaussian pulse of Study 05 for a square one, and the first step with the same Lax–Wendroff weights turns a 1 into 1.125. Work through two steps at the edge, follow the height and position of the peak on four grids, then limit the flux correction near the jumps.'
 description: 'Compare upwind, Lax–Wendroff, and the van Leer limiter on a periodic ring. Track the overshoot of a square pulse, the width of its oscillations, and the discrete L¹ error after one lap.'

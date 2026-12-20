@@ -23,3 +23,5 @@ The [self-directed Poisson rewrite](/en/notes/systems/poisson-equation/self-dire
 6. **[A steady boundary layer](/en/notes/systems/poisson-to-ns/boundary-layer/).** Compare centered and upwind differences in a thin layer where advection balances diffusion.
 7. **[A Burgers shock](/en/notes/systems/poisson-to-ns/burgers-shock/).** Track the position of the same discontinuity under two discretizations.
 8. **[Projection on a staggered grid](/en/notes/systems/poisson-to-ns/staggered-grid/).** Revisit the second study with pressure at cell centers and velocity components on cell faces. Compare the residual and divergence again.
+9. **[A square pulse on a ring](/en/notes/systems/poisson-to-ns/square-pulse/).** Replace the Gaussian of the fifth study with a square pulse and find the step where its peak first rises above 1. Then limit the flux correction near the jumps.
+10. **[When can we stop solving the pressure equation?](/en/notes/systems/poisson-to-ns/solve-budget/)** Stay on the staggered grid of the eighth study and follow the divergence and the velocity error step by step. Draw a stopping line, then see whether the opening stretch can run in single precision.

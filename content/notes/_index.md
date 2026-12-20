@@ -65,7 +65,7 @@ aliases:
 
 从封闭方盒里的压力方程开始，研究压力如何修正速度，以及对流和黏性怎样改变下一步的速度场。
 
-- [主线说明与八个课题的阅读顺序](/notes/systems/poisson-to-ns/)
+- [主线说明与十个课题的阅读顺序](/notes/systems/poisson-to-ns/)
 
 </details>
 

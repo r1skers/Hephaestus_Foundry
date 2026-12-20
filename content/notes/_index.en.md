@@ -65,7 +65,7 @@ Starting with a one-dimensional energy functional, this thread moves through dis
 
 Start with the pressure equation in a closed box, then follow how pressure corrects velocity and how advection and viscosity advance the velocity field in time.
 
-- [Thread overview and reading order for the eight studies](/en/notes/systems/poisson-to-ns/)
+- [Thread overview and reading order for the ten studies](/en/notes/systems/poisson-to-ns/)
 
 </details>
 

@@ -36,7 +36,7 @@ $$
 \frac{\partial T}{\partial n}=0 \quad \text{on }\partial\Omega.
 $$
 
-I sample $T_0(x,y)=\exp\!\big(\cos(\pi x)+\cos(\pi y)-2\big)$ at each node $(ih,jh)$. The hottest point is the lower-left corner $(0,0)$ at $1$. The coldest is the upper-right corner $(1,1)$ at $e^{-4}\approx0.0183$. The initial profile has zero normal derivative on all four walls. As heat spreads, the exact temperature stays within $[e^{-4},1]$ everywhere.
+I sample $T_0(x,y)=$ $\exp\!\big(\cos(\pi x)+\cos(\pi y)-2\big)$ at each node $(ih,jh)$. The hottest point is the lower-left corner $(0,0)$ at $1$. The coldest is the upper-right corner $(1,1)$ at $e^{-4}\approx0.0183$. The initial profile has zero normal derivative on all four walls. As heat spreads, the exact temperature stays within $[e^{-4},1]$ everywhere.
 
 ### 2.2 From a discharging capacitor to an explicit grid update {#explicit-update}
 
@@ -88,7 +88,7 @@ For example, `first_crossing(16, 0.26, np.float64)` returns a crossing at step 5
 
 ### 2.3 Time steps, stopping rule, and comparison runs {#measurements}
 
-**Reproducing the reference table.** The main experiment uses double precision (FP64). For each $N=16,32,64,128$, I run $r=0.24,0.25,0.251,0.255,0.26,0.27,0.30,0.40,0.50$, sampling the initial function again at the start of each run. At fixed $r$, doubling $N$ halves $h$ and cuts the physical time step $\Delta t=rh^2$ to one quarter of its previous value.
+**Reproducing the reference table.** The main experiment uses double precision (FP64). For each $N=16,32,64,128$, I run $r=0.24,0.25,0.251,$ $0.255,0.26,0.27,$ $0.30,0.40,0.50$, sampling the initial function again at the start of each run. At fixed $r$, doubling $N$ halves $h$ and cuts the physical time step $\Delta t=rh^2$ to one quarter of its previous value.
 
 After each update, I record $M_n=\max_{i,j}|T^{(n)}_{ij}|$ over every node, including the walls and corners. The first time $M_n>10$, I save the step number $K=n$ and the temperature field. The threshold of 10 is well above the upper bound of 1 for the exact solution, so it marks a clear sign of instability across runs. A dash in the table means the run completed 200,000 steps without crossing. The loop starts at `k=0`, so a crossing on the first update counts as $K=1$.
 

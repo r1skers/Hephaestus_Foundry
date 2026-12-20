@@ -184,7 +184,7 @@ We can now return to the hand calculation in Section 4.1. The energy for this bo
 <summary>Why does every nonconstant field have positive quadratic energy?</summary>
 
 Group the two ends of each grid edge in $\langle v,A_hv\rangle_W$. For an edge joining nodes $s,t$, let $\gamma_{st}=-W_s(A_h)_{st}=-W_t(A_h)_{ts}>0$ be the magnitude of its balanced coefficient. The two contributions give
-$\gamma_{st}[v_s(v_s-v_t)+v_t(v_t-v_s)]=\gamma_{st}(v_s-v_t)^2$.
+$\gamma_{st}[v_s(v_s-v_t)+v_t(v_t-v_s)]=$ $\gamma_{st}(v_s-v_t)^2$.
 The energy is a sum of squared differences with positive weights. It vanishes only if all neighboring nodes have the same value. The grid is connected, so such a field is constant. Imposing zero weighted mean leaves only the zero vector.
 
 </details>

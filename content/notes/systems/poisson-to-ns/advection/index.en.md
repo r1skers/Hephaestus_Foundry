@@ -161,7 +161,7 @@ $$
 
 [![Top panel shows three Gaussian copies shifted by zero, one, and two cells. Below, two upwind averages give a peak of 0.8033 where the exact one-cell shift gives 1.](upwind-two-step-mixture.en.png)](upwind-two-step-mixture.en.png)
 
-For this illustration alone I use $N=20$, so $h=\sigma=0.05$ and the nodes are easy to see. After two steps the exact peak moves from $x=0.50$ to $0.55$. At $0.55$ only the middle copy reaches 1. The other two contribute their value one cell from their own peaks, $e^{-1/2}\approx0.6065$. The weighted sum is $0.25\times0.6065+0.5\times1+0.25\times0.6065\approx0.8033$. The numerical peak lands at the expected node and has already lost almost a fifth of its height.
+For this illustration alone I use $N=20$, so $h=\sigma=0.05$ and the nodes are easy to see. After two steps the exact peak moves from $x=0.50$ to $0.55$. At $0.55$ only the middle copy reaches 1. The other two contribute their value one cell from their own peaks, $e^{-1/2}\approx0.6065$. The weighted sum is $0.25\times0.6065+0.5\times1\:+$ $0.25\times0.6065\approx0.8033$. The numerical peak lands at the expected node and has already lost almost a fifth of its height.
 
 ### 4.2 Can two steps tell us the peak after a full lap? {#peak-prediction}
 

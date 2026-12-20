@@ -142,8 +142,8 @@ Fix $j$ and look along $x$ from the left wall. Call the values at the first two 
 
 Reading the three values from left to right, the second difference in $x$ at the first cell is $(\Phi_{-1}-2\Phi_0+\Phi_1)/h^2$. Substitute the ghost value $\Phi_{-1}$ from each row.
 
-- In the top row, `symmetric` sets $\Phi_{-1}=\Phi_0$. The two values across the wall agree, so the normal difference there is zero. The second difference in the first cell becomes $(\Phi_0-2\Phi_0+\Phi_1)/h^2=(\Phi_1-\Phi_0)/h^2$.
-- In the bottom row, `reflect` sets $\Phi_{-1}=\Phi_1$, shifting the mirror half a cell inward. The second difference becomes $(\Phi_1-2\Phi_0+\Phi_1)/h^2=2(\Phi_1-\Phi_0)/h^2$. The same difference between neighboring cells is counted twice.
+- In the top row, `symmetric` sets $\Phi_{-1}=\Phi_0$. The two values across the wall agree, so the normal difference there is zero. The second difference in the first cell becomes $(\Phi_0-2\Phi_0+\Phi_1)/h^2=$ $(\Phi_1-\Phi_0)/h^2$.
+- In the bottom row, `reflect` sets $\Phi_{-1}=\Phi_1$, shifting the mirror half a cell inward. The second difference becomes $(\Phi_1-2\Phi_0+\Phi_1)/h^2=$ $2(\Phi_1-\Phi_0)/h^2$. The same difference between neighboring cells is counted twice.
 
 | Ghost fill | Jacobi divisor | Effect at the first cell beside the left wall |
 |---|---|---|

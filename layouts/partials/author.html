@@ -3,7 +3,7 @@
   {{- $authorType := printf "%T" $author -}}
   {{- if or (eq $authorType "[]string") (eq $authorType "[]interface {}") -}}
     {{- delimit $author ", " -}}
-  {{- else if or (eq $authorType "map[string]interface {}") (eq $authorType "maps.Params") -}}
+  {{- else if reflect.IsMap $author -}}
     {{- with index $author "name" -}}
       {{- . -}}
     {{- else -}}

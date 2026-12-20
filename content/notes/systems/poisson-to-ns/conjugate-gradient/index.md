@@ -184,7 +184,7 @@ $$
 <summary>为什么除了常数方向，其余方向的能量都为正？</summary>
 
 把 $\langle v,A_hv\rangle_W$ 中同一条网格边两端的项放在一起。设边的两端为 $s,t$，配平后的系数大小为 $\gamma_{st}=-W_s(A_h)_{st}=-W_t(A_h)_{ts}>0$，两端合起来的贡献是
-$\gamma_{st}[v_s(v_s-v_t)+v_t(v_t-v_s)]=\gamma_{st}(v_s-v_t)^2$。
+$\gamma_{st}[v_s(v_s-v_t)+v_t(v_t-v_s)]=$ $\gamma_{st}(v_s-v_t)^2$。
 所以能量是各条边上差值平方的正权和，只有所有相邻点取值都相同时才为零。网格是连通的，这样的场只能是常数。再要求加权平均为零，就只剩零向量。
 
 </details>

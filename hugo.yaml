@@ -44,8 +44,7 @@ markup:
     noClasses: false
 
 params:
-  author:
-    name: "r1skers"
+  author: "r1skers"
 
   mainSections:
     - posts

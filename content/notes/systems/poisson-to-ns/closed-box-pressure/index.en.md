@@ -154,9 +154,9 @@ The three nodes in the upper panel are $P_0,P_1,P_2$, from left to right. Reflec
 2. Define the two **edge differences**, $d_L=P_0-P_1$ on the left and $d_R=P_1-P_2$ on the right.
 3. Rewrite the three rows in terms of these differences.
    - Left endpoint: $2P_0-2P_1=2d_L$.
-   - Interior node: $2P_1-P_0-P_2=(P_1-P_0)+(P_1-P_2)=-d_L+d_R=d_R-d_L$.
+   - Interior node: $2P_1-P_0-P_2=$ $(P_1-P_0)+(P_1-P_2)=$ $-d_L+d_R=d_R-d_L$.
    - Right endpoint: $2P_2-2P_1=-2d_R$.
-4. Multiply each row by its weight and add the rows. Cancellation requires $a(2d_L)+b(d_R-d_L)+c(-2d_R)=0$.
+4. Multiply each row by its weight and add the rows. Cancellation requires $a(2d_L)+b(d_R-d_L)\:+$ $c(-2d_R)=0$.
 5. Collect the coefficients of the two differences to get $(2a-b)d_L+(b-2c)d_R=0$.
 
 With $P_1$ fixed, changing $P_0$ varies only $d_L$, and changing $P_2$ varies only $d_R$. For the sum to vanish for arbitrary node values, both coefficients must vanish, so $2a-b=0$ and $b-2c=0$. Setting $b=1$ gives $(a,b,c)=(\tfrac12,1,\tfrac12)$.
